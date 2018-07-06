@@ -1,0 +1,1 @@
+Schematics, Diagrams, and Figures explaining the project (specifically, information traversal from client to server).
