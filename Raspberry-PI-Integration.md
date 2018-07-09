@@ -4,4 +4,4 @@ The Raspberry Pi is a series of small single-board computers developed in the Un
 
 Using Docker to contain the service does not incur much overhead in the limited available resources on the Pi. As such we don't need a bloated operating system to run these images. 
 
-In this project,
+In this project,we have several 
