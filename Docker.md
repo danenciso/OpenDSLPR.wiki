@@ -1,1 +1,5 @@
 About Docker
+
+Docker is the company driving the container movement and the only container platform provider to address every application across the hybrid cloud. Docker enables true independence between applications and infrastructure and developers and IT ops to unlock their potential and creates a model for better collaboration and innovation.
+
+As an emerging virtualization approach, Docker has many advantages over traditional virtualization.The container makes the application faster, more secure and cheaper to operate, Docker helps free up time and resources to build new applications. Transform IT without having to re-tool, re-code or re-educate existing applications, policies or staff. Once containerized and on the secure supply chain, Docker uniquely addresses the needs across the IT organization -- from bringing the legacy forward to enabling future development. 
